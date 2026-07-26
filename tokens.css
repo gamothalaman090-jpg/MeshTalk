@@ -1,0 +1,115 @@
+/* Hallmark · component: mobile-app-theme · genre: atmospheric · theme: Midnight
+ * paper-band: dark (L<30%) · display-style: grotesk-sans · accent-hue: cool (cyan ~220°)
+ * states: N/A (token file) · contrast: pass
+ * Pre-emit critique: P5 H5 E4 S5 R4 V4
+ */
+
+/* ── MeshTalk Design Tokens — Midnight (Atmospheric) ─────────────────────
+ *
+ * Colour system: OKLCH throughout. No inline hex permitted in component files.
+ * Font roles: --font-display (Space Grotesk) + --font-mono (JetBrains Mono).
+ * Spacing: 4pt scale with semantic names.
+ * Motion: transform + opacity only. prefers-reduced-motion respected.
+ * ───────────────────────────────────────────────────────────────────────── */
+
+:root {
+  /* ── Paper (background) ─────────────────────────────────────────────── */
+  --color-paper:       oklch(10% 0.010 240);   /* near-black, cool tint   */
+  --color-paper-1:     oklch(13% 0.012 240);   /* card surface            */
+  --color-paper-2:     oklch(16% 0.014 240);   /* elevated surface        */
+  --color-paper-3:     oklch(20% 0.016 240);   /* hover state             */
+
+  /* ── Ink (text) ─────────────────────────────────────────────────────── */
+  --color-ink:         oklch(96% 0.006 240);   /* primary text            */
+  --color-ink-2:       oklch(72% 0.012 240);   /* secondary text          */
+  --color-ink-3:       oklch(50% 0.012 240);   /* muted / metadata        */
+  --color-ink-disabled:oklch(35% 0.008 240);   /* disabled state          */
+
+  /* ── Accent (cyan-blue — mesh signal colour) ────────────────────────── */
+  --color-accent:      oklch(72% 0.18  220);   /* primary accent          */
+  --color-accent-dim:  oklch(55% 0.14  220);   /* dim / inactive          */
+  --color-accent-glow: oklch(72% 0.18  220 / 0.25); /* glow overlay      */
+
+  /* ── Status ──────────────────────────────────────────────────────────── */
+  --color-success:     oklch(72% 0.18  145);   /* green — delivered       */
+  --color-warning:     oklch(80% 0.18   75);   /* amber — relay           */
+  --color-error:       oklch(65% 0.22   20);   /* red — failed            */
+
+  /* ── Channel accent palette (for room colour coding) ────────────────── */
+  --color-ch-cyan:     oklch(72% 0.18  220);
+  --color-ch-purple:   oklch(65% 0.20  290);
+  --color-ch-green:    oklch(68% 0.18  145);
+  --color-ch-orange:   oklch(72% 0.18   55);
+  --color-ch-rose:     oklch(65% 0.20   10);
+
+  /* ── Borders / Dividers ──────────────────────────────────────────────── */
+  --color-border:      oklch(24% 0.016 240);
+  --color-border-focus:var(--color-accent);
+
+  /* ── Fonts ────────────────────────────────────────────────────────────── */
+  --font-display: 'Space Grotesk', system-ui, sans-serif;
+  --font-body:    'Space Grotesk', system-ui, sans-serif;
+  --font-mono:    'JetBrains Mono', 'Fira Code', monospace;
+
+  /* ── Type Scale ──────────────────────────────────────────────────────── */
+  --text-xs:   11px;
+  --text-sm:   13px;
+  --text-base: 15px;
+  --text-md:   17px;
+  --text-lg:   20px;
+  --text-xl:   24px;
+  --text-2xl:  30px;
+  --text-3xl:  36px;
+
+  /* ── Spacing (4pt scale) ─────────────────────────────────────────────── */
+  --space-1:    4px;
+  --space-2:    8px;
+  --space-3:   12px;
+  --space-4:   16px;
+  --space-5:   20px;
+  --space-6:   24px;
+  --space-8:   32px;
+  --space-10:  40px;
+  --space-12:  48px;
+  --space-16:  64px;
+
+  /* Semantic aliases */
+  --space-xs:  var(--space-2);
+  --space-sm:  var(--space-3);
+  --space-md:  var(--space-4);
+  --space-lg:  var(--space-6);
+  --space-xl:  var(--space-8);
+  --space-2xl: var(--space-12);
+
+  /* ── Radius ───────────────────────────────────────────────────────────── */
+  --radius-sm:  6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  /* ── Elevation / Shadow ──────────────────────────────────────────────── */
+  --shadow-sm: 0 1px  4px oklch(0% 0 0 / 0.40);
+  --shadow-md: 0 4px 16px oklch(0% 0 0 / 0.50);
+  --shadow-lg: 0 8px 32px oklch(0% 0 0 / 0.60);
+  --shadow-accent: 0 0 20px var(--color-accent-glow);
+
+  /* ── Motion ───────────────────────────────────────────────────────────── */
+  --dur-fast:    150ms;
+  --dur-med:     300ms;
+  --dur-slow:    500ms;
+  --ease-out:    cubic-bezier(0.0, 0.0, 0.2, 1.0);
+  --ease-in:     cubic-bezier(0.4, 0.0, 1.0, 1.0);
+  --ease-in-out: cubic-bezier(0.4, 0.0, 0.2, 1.0);
+
+  /* ── Focus ring ──────────────────────────────────────────────────────── */
+  --focus-ring: 0 0 0 2px var(--color-accent);
+}
+
+/* ── Reduced motion ─────────────────────────────────────────────────────── */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
