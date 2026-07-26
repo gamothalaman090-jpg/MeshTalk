@@ -169,7 +169,7 @@ class _RadarPainter extends CustomPainter {
     final maxRadius = size.height * 0.42;
 
     final gridPaint = Paint()
-      color = MeshTokens.border
+      ..color = MeshTokens.border
       ..style = PaintingStyle.stroke
       ..strokeWidth = 1.0;
 

@@ -43,6 +43,8 @@ dependencies:
   sentry_flutter: ^8.14.1
 
   # ── Utilities ─────────────────────────────────────────────────────────────
+  http: ^1.2.2
+  connectivity_plus: ^6.1.0
   logger: ^2.5.0
   freezed_annotation: ^2.4.4
   json_annotation: ^4.9.0

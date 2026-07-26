@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
-import '../../design/theme.dart';
-import '../../shared/router/app_router.dart';
-import '../permissions/permissions_notifier.dart';
+import 'package:meshtalk/design/theme.dart';
+import 'package:meshtalk/shared/router/app_router.dart';
+import 'package:meshtalk/features/permissions/permissions_notifier.dart';
 
 class PermissionsScreen extends ConsumerWidget {
   const PermissionsScreen({super.key});
